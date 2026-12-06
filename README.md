@@ -46,3 +46,5 @@ Individual 2× exports are in [`assets/screens`](assets/screens).
 Designed by **Shravani Kadam**. AI assistants helped with research synthesis, copy drafts and parts of the Figma build; product decisions and final review are mine.
 
 Other case studies: [Dispatchr](https://github.com/Shravani187/dispatchr-ui-ux-case-study) · [Lumen Skin](https://github.com/Shravani187/lumen-ui-ux-case-study) · [Behance](https://www.behance.net/shravanikadam16)
+
+_Last updated: December 2026_
